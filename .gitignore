@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 
 # Ignore virtual environment folder
+agentic-rag-env/
 rag-agent/
 
 # Ignore Chroma vector database
